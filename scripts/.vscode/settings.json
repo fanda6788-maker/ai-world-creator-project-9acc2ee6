@@ -1,0 +1,31 @@
+{
+  "Lua.workspace.library": [
+    "D:\\迁移文件夹\\创造世界\\造世界编辑器\\resources\\addon\\lua-support\\Meta",
+    "D:\\迁移文件夹\\创造世界\\造世界编辑器\\resources\\addon\\lua-support\\Library"
+  ],
+  "Lua.workspace.ignoreDir": [
+    "[cC][lL][iI][eE][nN][tT]/[oO][fF][fF][iI][cC][iI][aA][lL]/**",
+    "[cC][lL][iI][eE][nN][tT]/[iI][nN][dD][eE][xX].[lL][uU][aA]",
+    "runtime-builtin/"
+  ],
+  "Lua.runtime.path": [
+    "C:\\Users\\fanda\\AppData\\Roaming\\AI World Creator\\projects\\project-9acc2ee6-3620-4bad-a839-249ba8bba8cb\\scripts\\client\\?.lua",
+    "D:\\迁移文件夹\\创造世界\\造世界编辑器\\resources\\addon\\lua-support\\Library\\?.lua"
+  ],
+  "Lua.runtime.pathStrict": true,
+  "Lua.completion.requireSeparator": ".",
+  "Lua.runtime.plugin": "D:\\迁移文件夹\\创造世界\\造世界编辑器\\resources\\addon\\lua-support\\Plugins\\main.lua",
+  "Lua.runtime.version": "Lua 5.3",
+  "Lua.workspace.checkThirdParty": "Disable",
+  "Lua.diagnostics.workspaceEvent": "None",
+  "Lua.diagnostics.libraryFiles": "Disable",
+  "files.watcherExclude": {
+    "[cC][lL][iI][eE][nN][tT]/[oO][fF][fF][iI][cC][iI][aA][lL]/**": true
+  },
+  "files.associations": {
+    "**/[cC][lL][iI][eE][nN][tT]/[oO][fF][fF][iI][cC][iI][aA][lL]/**/*.[lL][uU][aA]": "plaintext"
+  },
+  "[lua]": {
+    "editor.wordBasedSuggestions": "off"
+  }
+}

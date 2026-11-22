@@ -1,0 +1,10 @@
+{
+    "Variable types": {
+        "prefix": "---@var",
+        "scope": "lua",
+        "body": [
+            "---@var ${1:varName}:${2|varType, bool, int, float, string, Vector2, Vector3, Vector4, Color, List, Dictionary|}"
+        ],
+        "description": "LuaScript 变量声明模板"
+    }
+}

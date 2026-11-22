@@ -1762,6 +1762,202 @@
       "workspaceId": "workspace_ulmbfs6v",
       "opencodeSessionId": "ses_e2686e901ffeKc6LBkJd5BbYLX",
       "annotationSubmissions": {}
+    },
+    {
+      "id": "pcg_session_1795102181410_1gp8ynsp",
+      "title": "维多利亚伦敦侦探",
+      "turnStage": "done",
+      "isNewBranch": false,
+      "messages": [
+        {
+          "id": "msg_1795102181416_a9618p09",
+          "role": "user",
+          "content": "```text\n生成一张福尔摩斯题材维多利亚时代伦敦街区的完整俯视地图，用作侦探游戏世界规划图。高角度正交俯视构图，完整展示整个可玩区域，建筑、道路和剧情地点关系清晰，地图结构真实、紧凑、方便玩家辨认方向。\n\n地图采用“一条主街、两条侧巷、一条河岸道路”的结构。\n\n宽阔的鹅卵石主街贯穿整个街区，连接维多利亚剧院、街角酒馆、侦探事务所、旅馆和城市公共钟柱。钟柱位于街区中心的小型十字路口，作为玩家辨认方向的核心地标。\n\n住宅侧巷从主街延伸，沿途排列连续的红砖联排住宅，最终通向恩肖宅邸。恩肖宅邸位于安静的侧巷尽头，拥有围墙、铁门、前院花园和清楚的正门通道，建筑不能直接贴在繁忙主街上。\n\n商业侧巷连接警察局、报社与印刷所、旅馆和其他临街商铺。警察局位于中心路口附近，报社拥有烟囱和印刷工坊，街角酒馆位于主街拐角，形成明显的暖色视觉焦点。\n\n河岸道路从商业区延伸到泰晤士河边，逐渐变窄，最终通向一座独立的旧船屋和木质码头。船屋位于地图最远端，被河雾包围，作为绑架案最终场景。\n\n哥特式教堂位于街区远端，拥有高耸尖塔、墓园、石墙和铁门，从多个路口都能看到尖塔，用作远距离方向地标。维多利亚剧院位于主街一端，华丽石材立面和暖黄色门灯构成主街端景。\n\n侦探事务所位于地图中央偏下位置，靠近玩家出生区域，是玩家反复返回的核心据点。事务所门前必须有开阔、清晰、没有树篱遮挡的道路视线。\n\n所有建筑各自拥有独立地块，不得互相穿插，不得重叠，不得悬空。内部空间全部隐藏在室外地图之外，俯视地图中只能看到完整屋顶和外部建筑，不能出现敞开的室内、黑色底板、空洞房间或裸露墙体。\n\n普通居民房采用连续联排形式，不要把每栋住宅孤立摆放。使用不同高度的红砖立面、板岩屋顶、烟囱、凸窗和小门廊形成变化，同时保持统一的维多利亚时代伦敦风格。\n\n道路全部贴合地面，不得穿过建筑、围墙和花园。主街车行道宽约七至八米，两侧石板人行道各宽约两米。住宅巷和商业巷宽约五至六米。建筑入口与人行道之间使用平缓石板衔接。\n\n道路使用深灰色、雨后湿润的不规则花岗岩鹅卵石，车轮经过的位置形成轻微磨损和车辙。人行道使用浅灰色大块石板，配置花岗岩路缘石、排水沟、维多利亚式铸铁排水篦子。路口使用扇形或放射状石块铺装，不使用现代斑马线和道路标线。\n\n道路两侧布置维多利亚煤气灯、少量长椅、马车停靠点、铸铁护栏、木箱、货物包、碎纸、落叶、泥水和排水设施。装饰物集中在墙角、店铺门前和排水沟附近，不要平均散布，不得堵塞主要通道。\n\n整体美术风格为十九世纪末伦敦，冷灰蓝色阴雨环境，红砖、煤烟石材、深色板岩屋顶、潮湿鹅卵石路面和暖黄色煤气灯形成冷暖对比。河面围绕地图边缘，河岸设置石砌护墙、铁栏和木质码头。轻微伦敦薄雾只柔化远景，近处道路和建筑细节必须清晰可见。\n\n画面精致、真实、具有古典悬疑氛围，同时保持游戏地图信息清楚。建筑密度较高，街道围合感强，避免大片无用途空地。每个路口都应能看到下一个建筑入口或远处地标。\n\n不要人物，不要文字，不要名称标注，不要现代汽车，不要沥青，不要交通灯，不要现代道路标线，不要霓虹灯，不要高楼大厦，不要现代设施，不要奇幻建筑，不要建筑重叠，不要道路悬空，不要黑色空洞，不要可见室内，不要孤立散落的建筑模型。\n```",
+          "createdAt": 1795102181416,
+          "turnId": "turn_1795102174717_br4qbhli",
+          "artifactRefs": [
+            "input_1795102181416_ml3u404l"
+          ]
+        },
+        {
+          "id": "msg_process_6kdxhj07",
+          "createdAt": 1795102181428,
+          "role": "assistant",
+          "turnId": "turn_1795102174717_br4qbhli",
+          "disclosure": {
+            "version": 1,
+            "status": "cancelled",
+            "activities": [
+              {
+                "id": "tool:call_ed642b6fe7af47bdaa20b11a",
+                "title": "查阅资料",
+                "status": "completed",
+                "kind": "tool",
+                "order": 1,
+                "icon": "file-search-01",
+                "completedGroupText": "已查阅 {count} 份资料"
+              },
+              {
+                "id": "tool:call_f59cd42be578440aad2c9cda",
+                "title": "使用原图作为地图参考",
+                "status": "completed",
+                "kind": "tool",
+                "order": 3,
+                "icon": "upload-cloud-02"
+              },
+              {
+                "id": "tool:call_3f77cb30c02e4d799cbb2e76",
+                "title": "生成地形",
+                "status": "cancelled",
+                "kind": "tool",
+                "order": 5,
+                "icon": "magic-wand-02"
+              }
+            ],
+            "commentaryItems": [
+              {
+                "id": "prt_1f46dd3c8001suY6yEN4s5kyD4",
+                "order": 0,
+                "text": "我先查看你上传的图片，确认它的用途后开始生成。"
+              },
+              {
+                "id": "prt_1f46e0bcc001CkCMjHNDMTAjv5",
+                "order": 2,
+                "text": "上传的图片正是一张完整的维多利亚时代伦敦街区俯视图，与你的需求高度吻合（钟柱路口、联排住宅、教堂、码头船屋、河岸环绕、冷暖对比），我直接将它登记为地图参考并继续生成 3D 地形。"
+              },
+              {
+                "id": "prt_1f46e2604001p6yFUhEr69tWms",
+                "order": 4,
+                "text": "原图已登记成功，接下来基于它生成 3D 地形。"
+              }
+            ]
+          },
+          "questions": [
+            {
+              "status": "rejected",
+              "requestId": "que_1f47134110016BivsuLK3SF0PN",
+              "startedAt": 1795102422338,
+              "items": [
+                {
+                  "pcg": {
+                    "version": 1,
+                    "kind": "terrain",
+                    "terrainArtifactId": "terrain_1795102221850_mjgwytqt"
+                  },
+                  "custom": true,
+                  "header": "3D地形确认",
+                  "multiple": false,
+                  "options": [
+                    {
+                      "description": "确认当前选择",
+                      "label": "确认"
+                    }
+                  ],
+                  "question": "3D地形确认"
+                }
+              ],
+              "endedAt": 1795103026887
+            }
+          ],
+          "executionStartedAt": 1795102190898,
+          "executionDurationMs": 237660.29999995232
+        }
+      ],
+      "artifacts": {
+        "input_1795102181416_ml3u404l": {
+          "id": "input_1795102181416_ml3u404l",
+          "kind": "inputImage",
+          "status": "completed",
+          "createdAt": 1795102181416,
+          "updatedAt": 1795102181416,
+          "sourceMessageId": "msg_1795102181416_a9618p09",
+          "image": {
+            "remoteUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/5d057cc53cec4365b62b4a0ef68dc5a5.png"
+          }
+        },
+        "preview_5i149dfx": {
+          "id": "preview_5i149dfx",
+          "kind": "mapPreview",
+          "status": "completed",
+          "createdAt": 1795102215587,
+          "displayTitle": "维多利亚伦敦侦探街区",
+          "updatedAt": 1795102215867,
+          "image": {
+            "remoteUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/5d057cc53cec4365b62b4a0ef68dc5a5.png"
+          },
+          "prompt": "用户上传的图片是一张完整的维多利亚时代伦敦街区高角度俯视地图，包含主街、侧巷、河岸道路、钟柱路口、联排红砖住宅、教堂尖塔、码头船屋等元素，结构紧凑、风格统一，与用户文字描述的侦探游戏地图需求完全一致，适合直接作为地图参考输入。",
+          "candidateId": "adab3c42-03ba-412c-9bb2-1c3a3294a778",
+          "candidateIndex": 0,
+          "turnId": "turn_1795102174717_br4qbhli"
+        },
+        "terrain_1795102221850_mjgwytqt": {
+          "createdAt": 1795102221850,
+          "heightMap": {
+            "remoteUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/40d463530f204d9497b8d7ec5ba2b806.png"
+          },
+          "id": "terrain_1795102221850_mjgwytqt",
+          "kind": "terrain3d",
+          "preview": {
+            "remoteUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/a8f84d4726244eebafa522563affb4f9.jpeg"
+          },
+          "prompt": "这片区域为四面被海洋环绕的海岛，整体面积大半是外缘环绕的草原与岩石地形组合的滨海岸带，环岛边缘为裸露岩石的缓岩岸，内侧衔接草被覆盖的平缓草原，地势从岸线向岛中部微缓抬升。岛心区域由纵横连通的道路网络分割出二十余块形状规整的铺装硬质场地，道路以中心环岛为枢纽向东西南北四个方向延伸，路网整体呈正交网格布局，所有铺装场地通过道路互联互通，区域内地势整体平缓无明显高差起伏，各场地间以道路自然衔接，铺装区域外围与周边草原平缓过渡。",
+          "semanticMap": {
+            "remoteUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/a875fc51d783407ead05b64acea4379d.png"
+          },
+          "sourcePreviewArtifactId": "preview_5i149dfx",
+          "sourceSceneImage": {
+            "remoteUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/5d057cc53cec4365b62b4a0ef68dc5a5.png"
+          },
+          "status": "completed",
+          "terrainLayers": [
+            "Grasslands",
+            "RockyTerrain",
+            "Sea",
+            "Plain",
+            "Road"
+          ],
+          "topView": {
+            "remoteUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/a8f84d4726244eebafa522563affb4f9.jpeg"
+          },
+          "turnId": "turn_1795102174717_br4qbhli",
+          "updatedAt": 1795102421981,
+          "mapSize": 64,
+          "terrainDescription": "这片区域为四面被海洋环绕的海岛，整体面积大半是外缘环绕的草原与岩石地形组合的滨海岸带，环岛边缘为裸露岩石的缓岩岸，内侧衔接草被覆盖的平缓草原，地势从岸线向岛中部微缓抬升。岛心区域由纵横连通的道路网络分割出二十余块形状规整的铺装硬质场地，道路以中心环岛为枢纽向东西南北四个方向延伸，路网整体呈正交网格布局，所有铺装场地通过道路互联互通，区域内地势整体平缓无明显高差起伏，各场地间以道路自然衔接，铺装区域外围与周边草原平缓过渡。",
+          "terrainTypes": [
+            {
+              "name": "Grasslands",
+              "description": "草原（草地为主，开阔）",
+              "color": "#7CFC00"
+            },
+            {
+              "name": "RockyTerrain",
+              "description": "岩石地形（裸露岩石或石地）",
+              "color": "#808080"
+            },
+            {
+              "name": "Sea",
+              "description": "海洋（外海或大规模水体）",
+              "color": "#0066CC"
+            },
+            {
+              "name": "Plain",
+              "description": "平原（开阔平坦地形）",
+              "color": "#90EE90"
+            },
+            {
+              "name": "Road",
+              "description": "道路（公路，交通线路，铺装/土路）",
+              "color": "#725729"
+            }
+          ]
+        }
+      },
+      "asyncAsset3dTasks": [],
+      "createdAt": 1795102181410,
+      "updatedAt": 1795103019443,
+      "workspaceId": "workspace_opoo2f2g",
+      "opencodeSessionId": "ses_e0b9274b8ffek5B7PI92XeVCA4",
+      "annotationSubmissions": {}
     }
   ]
 }

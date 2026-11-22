@@ -1,0 +1,677 @@
+﻿{
+  "LuaScript Awake": {
+    "prefix": "function Awake",
+    "scope": "lua",
+    "body": [
+      "function Awake()",
+      "\t$0",
+      "end"
+    ],
+    "description": "当脚本实例被加载时，会调用 Awake。"
+  },
+  "LuaScript Start": {
+    "prefix": "function Start",
+    "scope": "lua",
+    "body": [
+      "function Start()",
+      "\t$0",
+      "end"
+    ],
+    "description": "在首次调用任何 Update 方法之前启用脚本时，框架将调用 Start。"
+  },
+  "LuaScript Update": {
+    "prefix": "function Update",
+    "scope": "lua",
+    "body": [
+      "function Update()",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果启用了 MonoBehaviour，则每帧都会调用更新。"
+  },
+  "LuaScript FixedUpdate": {
+    "prefix": "function FixedUpdate",
+    "scope": "lua",
+    "body": [
+      "function FixedUpdate()",
+      "\t$0",
+      "end"
+    ],
+    "description": "在固定时间间隔（而非每帧）调用，专门用于处理物理相关逻辑（如刚体运动、碰撞检测等），确保物理计算的稳定性和帧速率独立性。"
+  },
+  "LuaScript LateUpdate": {
+    "prefix": "function LateUpdate",
+    "scope": "lua",
+    "body": [
+      "function LateUpdate()",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果启用了 Behaviour，则每帧都会调用 LateUpdate。"
+  },
+  "LuaScript OnDisable": {
+    "prefix": "function OnDisable",
+    "scope": "lua",
+    "body": [
+      "function OnDisable()",
+      "\t$0",
+      "end"
+    ],
+    "description": "当行为被禁用时，会调用此函数。"
+  },
+  "LuaScript OnEnable": {
+    "prefix": "function OnEnable",
+    "scope": "lua",
+    "body": [
+      "function OnEnable()",
+      "\t$0",
+      "end"
+    ],
+    "description": "当对象变为启用和活动状态时，调用此函数。"
+  },
+  "LuaScript OnCollisionEnter": {
+    "prefix": "function OnCollisionEnter",
+    "scope": "lua",
+    "body": [
+      "---@param c UnityEngine.Collision ",
+      "function OnCollisionEnter(c)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当此碰撞器/刚体开始接触另一个刚体/碰撞器时，将调用 OnCollisionEnter。"
+  },
+  "LuaScript OnCollisionExit": {
+    "prefix": "function OnCollisionExit",
+    "scope": "lua",
+    "body": [
+      "---@param c UnityEngine.Collision ",
+      "function OnCollisionExit(c)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当此碰撞器/刚体停止接触另一个刚体/碰撞器时，将调用 OnCollisionExit。"
+  },
+  "LuaScript OnTriggerEnter": {
+    "prefix": "function OnTriggerEnter",
+    "scope": "lua",
+    "body": [
+      "---@param c UnityEngine.Collision ",
+      "function OnTriggerEnter(c)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当一个 GameObject 与另一个 GameObject 碰撞时，Unity 会调用 OnTriggerEnter。"
+  },
+  "LuaScript OnTriggerExit": {
+    "prefix": "function OnTriggerExit",
+    "scope": "lua",
+    "body": [
+      "---@param c UnityEngine.Collision ",
+      "function OnTriggerExit(c)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当Collider停止接触触发器时，会调用OnTriggerExit。"
+  },
+  "LuaScript OnNetSpawned": {
+    "prefix": "function OnNetSpawned",
+    "scope": "lua",
+    "body": [
+      "function OnNetSpawned()",
+      "\t$0",
+      "end"
+    ],
+    "description": "网络对象生成后。"
+  },
+  "LuaScript OnOwnershipRequest": {
+    "prefix": "function OnOwnershipRequest",
+    "scope": "lua",
+    "body": [
+      "---@param senderID System.Int32 ",
+      "function OnOwnershipRequest(senderID)",
+      "\t$0",
+      "end"
+    ],
+    "description": "请求主权的事件，owner返回true代表同意主权转移；返回false代表不同意主权转移；当原来的owner同意时，才会发送OnOwnershipTransferred事件给所有其他人，才算正式完成owner的转移。如果一个物体上有多个脚本都有此事件函数，则所有脚本都返回true才是同意请求，若有一个脚本返回false，则拒绝请求，且后续的脚本中对应事件不再执行。"
+  },
+  "LuaScript OnOwnershipTransferred": {
+    "prefix": "function OnOwnershipTransferred",
+    "scope": "lua",
+    "body": [
+      "function OnOwnershipTransferred()",
+      "\t$0",
+      "end"
+    ],
+    "description": "当主权转移时，会触发此函数。"
+  },
+  "LuaScript OnControllershipTransferred": {
+    "prefix": "function OnControllershipTransferred",
+    "scope": "lua",
+    "body": [
+      "---@param prevDouyinPlayer DouyinPlayer ",
+      "---@param currentDouyinPlayer DouyinPlayer ",
+      "function OnControllershipTransferred(prevDouyinPlayer, currentDouyinPlayer)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当控制权转移时，会触发此函数。"
+  },
+  "LuaScript OnNetDestory": {
+    "prefix": "function OnNetDestory",
+    "scope": "lua",
+    "body": [
+      "function OnNetDestory()",
+      "\t$0",
+      "end"
+    ],
+    "description": "网络对象销毁前触发。"
+  },
+  "LuaScript OnVariablesSynced": {
+    "prefix": "function OnVariablesSynced",
+    "scope": "lua",
+    "body": [
+      "function OnVariablesSynced()",
+      "\t$0",
+      "end"
+    ],
+    "description": "同步变量需要更新时触发。"
+  },
+  "LuaScript OnUIPointerDown": {
+    "prefix": "function OnUIPointerDown",
+    "scope": "lua",
+    "body": [
+      "---@param ui UIType 玩家按下的按钮类型",
+      "function OnUIPointerDown(ui)",
+      "\t$0",
+      "end"
+    ],
+    "description": "UIType的枚举如下：| UIType | 描述 || --- | --- || CustomMain | 自定义主按钮 || CustomSub | 自定义副按钮 || Throw | 丢弃 || Jump | 跳跃 || MoveJoyStick | 移动摇杆 || HoldHands | 牵手 || StopHoldHands | 取消牵手 || Fly | 飞行/悬浮 || StandUp | 站起 |"
+  },
+  "LuaScript OnUIPointerUp": {
+    "prefix": "function OnUIPointerUp",
+    "scope": "lua",
+    "body": [
+      "---@param ui UIType 玩家按下的按钮类型",
+      "function OnUIPointerUp(ui)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当UI按钮被抬起时触发。"
+  },
+  "LuaScript OnUIPointerClick": {
+    "prefix": "function OnUIPointerClick",
+    "scope": "lua",
+    "body": [
+      "---@param ui UIType 玩家按下的按钮类型",
+      "function OnUIPointerClick(ui)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当UI按钮被点击时触发。"
+  },
+  "LuaScript OnUILongPress": {
+    "prefix": "function OnUILongPress",
+    "scope": "lua",
+    "body": [
+      "---@param ui UIType 玩家按下的按钮类型",
+      "function OnUILongPress(ui)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当UI按钮被长按时触发。"
+  },
+  "LuaScript OnUIDrag": {
+    "prefix": "function OnUIDrag",
+    "scope": "lua",
+    "body": [
+      "---@param ui UIType 玩家拖动的摇杆类型，通常为UIType.Main",
+      "---@param Pointer UnityEngine.Vector2 摇杆位置，当摇杆位于中心点时返回。横轴和纵轴的取值范围均为-1~1",
+      "---@param PointerDelta UnityEngine.Vector2 操纵杆的位置增量",
+      "function OnUIDrag(ui, Pointer, PointerDelta)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当UI按钮被拖拽时，摇杆触发。"
+  },
+  "LuaScript OnFocus": {
+    "prefix": "function OnFocus",
+    "scope": "lua",
+    "body": [
+      "---@param hand HandType 玩家按压屏幕的区域",
+      "function OnFocus(hand)",
+      "\t$0",
+      "end"
+    ],
+    "description": "获得焦点，成为默认交互物。"
+  },
+  "LuaScript OnLostFocus": {
+    "prefix": "function OnLostFocus",
+    "scope": "lua",
+    "body": [
+      "---@param hand HandType 玩家按压屏幕的区域",
+      "function OnLostFocus(hand)",
+      "\t$0",
+      "end"
+    ],
+    "description": "焦点丢失。"
+  },
+  "LuaScript On3DTouchBegin": {
+    "prefix": "function On3DTouchBegin",
+    "scope": "lua",
+    "body": [
+      "---@param hand HandType 玩家按压屏幕的区域",
+      "function On3DTouchBegin(hand)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当屏幕上按下某个对象时触发。"
+  },
+  "LuaScript On3DTouchDrag": {
+    "prefix": "function On3DTouchDrag",
+    "scope": "lua",
+    "body": [
+      "---@param hand HandType 玩家在屏幕上进行拖动操作的区域",
+      "---@param Pointer UnityEngine.Vector2 玩家在屏幕上拖动的位置",
+      "---@param PointerDelta UnityEngine.Vector2 玩家拖动的物体的位置增量",
+      "function On3DTouchDrag(hand, Pointer, PointerDelta)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当屏幕上有对象被按下并拖动时触发。"
+  },
+  "LuaScript On3DTouchEnd": {
+    "prefix": "function On3DTouchEnd",
+    "scope": "lua",
+    "body": [
+      "---@param hand HandType 玩家在屏幕上点击的区域",
+      "function On3DTouchEnd(hand)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当物体于屏幕上被释放时触发。"
+  },
+  "LuaScript On3DClick": {
+    "prefix": "function On3DClick",
+    "scope": "lua",
+    "body": [
+      "---@param hand HandType 玩家在屏幕上点击的区域",
+      "---@param matrix UnityEngine.Matrix4x4 玩家点击物体的交点相对于物体原始点的变换矩阵",
+      "function On3DClick(hand, matrix)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当屏幕上的对象被点击时触发。"
+  },
+  "LuaScript OnInteract": {
+    "prefix": "function OnInteract",
+    "scope": "lua",
+    "body": [
+      "---@param actor DouyinActor 与物体进行交互的 Actor",
+      "function OnInteract(actor)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当有 与之交互时触发，物体上需要挂上基础交互物件，交互规则符合组件配置内容。"
+  },
+  "LuaScript OnDrop": {
+    "prefix": "function OnDrop",
+    "scope": "lua",
+    "body": [
+      "---@param actor DouyinActor 与物体进行交互的 Actor",
+      "---@param hand HandType 玩家在屏幕上点击的区域",
+      "function OnDrop(actor, hand)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当物体被 丢弃时触发，调用 Api 时触发。"
+  },
+  "LuaScript OnTheft": {
+    "prefix": "function OnTheft",
+    "scope": "lua",
+    "body": [
+      "---@param from DouyinActor 被抢夺的 Actor",
+      "---@param to DouyinActor 发起抢夺的 Actor",
+      "function OnTheft(from, to)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当被 抢夺时触发，调用 API 时触发。"
+  },
+  "LuaScript OnPickUp": {
+    "prefix": "function OnPickUp",
+    "scope": "lua",
+    "body": [
+      "---@param actor DouyinActor 与载物体进行交互的 Actor",
+      "---@param hand HandType 玩家在屏幕上点击的区域",
+      "---@param pickUpPoint? UnityEngine.Matrix4x4 玩家点击物体的交点相对于物体原始点的变换矩阵，默认为 Matrix4*4.identify",
+      "function OnPickUp(actor, hand, pickUpPoint)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当物体被 捡起时触发，调用 Api 时触发。"
+  },
+  "LuaScript OnRespawn": {
+    "prefix": "function OnRespawn",
+    "scope": "lua",
+    "body": [
+      "function OnRespawn()",
+      "\t$0",
+      "end"
+    ],
+    "description": "物体重生时，目前是低于世界配置重生高度时重生。"
+  },
+  "LuaScript OnSeatEntered": {
+    "prefix": "function OnSeatEntered",
+    "scope": "lua",
+    "body": [
+      "---@param actor DouyinActor 与物体进行交互的 Actor",
+      "function OnSeatEntered(actor)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当被  坐下时，调用 Api 时触发。"
+  },
+  "LuaScript OnSeatExited": {
+    "prefix": "function OnSeatExited",
+    "scope": "lua",
+    "body": [
+      "---@param actor DouyinActor 与物体交互的 Actor",
+      "function OnSeatExited(actor)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当被 从座位上站起离开时，调用 Api 时触发。"
+  },
+  "LuaScript OnActorTriggerEnter": {
+    "prefix": "function OnActorTriggerEnter",
+    "scope": "lua",
+    "body": [
+      "---@param actor DouyinActor 指定的 Actor",
+      "function OnActorTriggerEnter(actor)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当 的胶囊体进入碰撞触发器时触发。"
+  },
+  "LuaScript OnActorCollisionExit": {
+    "prefix": "function OnActorCollisionExit",
+    "scope": "lua",
+    "body": [
+      "---@param actor DouyinActor 指定的 Actor",
+      "function OnActorCollisionExit(actor)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当 的胶囊体离开碰撞器时触发。"
+  },
+  "LuaScript OnActorCollisionEnter": {
+    "prefix": "function OnActorCollisionEnter",
+    "scope": "lua",
+    "body": [
+      "---@param actor DouyinActor 指定的 Actor",
+      "function OnActorCollisionEnter(actor)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当 的胶囊体进入碰撞器时触发。"
+  },
+  "LuaScript OnPlayerJoined": {
+    "prefix": "function OnPlayerJoined",
+    "scope": "lua",
+    "body": [
+      "---@param player DouyinPlayer 进入房间的玩家",
+      "---@param evt PlayerJoinEvent PlayerJoinEvent 的枚举值",
+      "function OnPlayerJoined(player, evt)",
+      "\t$0",
+      "end"
+    ],
+    "description": "该事件用于监听玩家加入房间的世界，不建议使用该事件监听火人加入游戏。使用该事件前，建议先阅读  章节，理解世界SDK中Actor和Player的差异。"
+  },
+  "LuaScript OnPlayerLeft": {
+    "prefix": "function OnPlayerLeft",
+    "scope": "lua",
+    "body": [
+      "---@param player DouyinPlayer 离开房间的玩家",
+      "---@param evt PlayerLeftEvent PlyaerLeftEvent 的枚举值",
+      "function OnPlayerLeft(player, evt)",
+      "\t$0",
+      "end"
+    ],
+    "description": "该事件用于监听玩家加入房间的世界，不建议使用该事件监听合养精灵加入游戏。使用该事件前，建议先阅读 章节，理解世界SDK中Actor和Player的差异。"
+  },
+  "LuaScript OnPlayerTriggerEnter": {
+    "prefix": "function OnPlayerTriggerEnter",
+    "scope": "lua",
+    "body": [
+      "---@param player DouyinPlayer 指定的玩家对象",
+      "function OnPlayerTriggerEnter(player)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当玩家的胶囊体进碰撞触发器时触发。"
+  },
+  "LuaScript OnPlayerTriggerExit": {
+    "prefix": "function OnPlayerTriggerExit",
+    "scope": "lua",
+    "body": [
+      "---@param player DouyinPlayer 指定的玩家对象",
+      "function OnPlayerTriggerExit(player)",
+      "\t$0",
+      "end"
+    ],
+    "description": "当玩家的胶囊体离开碰撞触发器时触发。"
+  },
+  "LuaScript OnActorSpawned": {
+    "prefix": "function OnActorSpawned",
+    "scope": "lua",
+    "body": [
+      "---@param actor DouyinActor 创建的 Actor",
+      "function OnActorSpawned(actor)",
+      "\t$0",
+      "end"
+    ],
+    "description": "Actor 出生 Spawn 的事件。"
+  },
+  "LuaScript OnActorDespawned": {
+    "prefix": "function OnActorDespawned",
+    "scope": "lua",
+    "body": [
+      "---@param actor DouyinActor 销毁的 Actor",
+      "function OnActorDespawned(actor)",
+      "\t$0",
+      "end"
+    ],
+    "description": "销毁 DeSpawn 事件。"
+  },
+  "LuaScript OnActorRespawn": {
+    "prefix": "function OnActorRespawn",
+    "scope": "lua",
+    "body": [
+      "---@param actor DouyinActor 重生的 Actor",
+      "function OnActorRespawn(actor)",
+      "\t$0",
+      "end"
+    ],
+    "description": "重生。"
+  },
+  "LuaScript OnMouseDown": {
+    "prefix": "function OnMouseDown",
+    "scope": "lua",
+    "body": [
+      "function OnMouseDown()",
+      "\t$0",
+      "end"
+    ],
+    "description": "当用户在 Collider 上按下鼠标按钮时，将调用 OnMouseDown。"
+  },
+  "LuaScript OnMouseDrag": {
+    "prefix": "function OnMouseDrag",
+    "scope": "lua",
+    "body": [
+      "function OnMouseDrag()",
+      "\t$0",
+      "end"
+    ],
+    "description": "当用户点击 Collider 并仍然按住鼠标时，将调用 OnMouseDrag。"
+  },
+  "LuaScript OnMouseExit": {
+    "prefix": "function OnMouseExit",
+    "scope": "lua",
+    "body": [
+      "function OnMouseExit()",
+      "\t$0",
+      "end"
+    ],
+    "description": "当鼠标不再位于Collider上方时调用。"
+  },
+  "LuaScript OnMouseEnter": {
+    "prefix": "function OnMouseEnter",
+    "scope": "lua",
+    "body": [
+      "function OnMouseEnter()",
+      "\t$0",
+      "end"
+    ],
+    "description": "当鼠标进入碰撞器时调用。"
+  },
+  "LuaScript OnMouseOver": {
+    "prefix": "function OnMouseOver",
+    "scope": "lua",
+    "body": [
+      "function OnMouseOver()",
+      "\t$0",
+      "end"
+    ],
+    "description": "当鼠标位于碰撞器上方时，每一帧都会调用"
+  },
+  "LuaScript OnMouseUp": {
+    "prefix": "function OnMouseUp",
+    "scope": "lua",
+    "body": [
+      "function OnMouseUp()",
+      "\t$0",
+      "end"
+    ],
+    "description": "当用户释放鼠标按钮时，会调用 OnMouseUp。"
+  },
+  "LuaScript OnMouseUpAsButton": {
+    "prefix": "function OnMouseUpAsButton",
+    "scope": "lua",
+    "body": [
+      "function OnMouseUpAsButton()",
+      "\t$0",
+      "end"
+    ],
+    "description": "仅当鼠标在按下时所在的 Collider 上释放时，才会调用 OnMouseUpAsButton。"
+  },
+  "LuaScript OnPointerClick": {
+    "prefix": "function OnPointerClick",
+    "scope": "lua",
+    "body": [
+      "---@param eventData UnityEngine.EventSystems.PointerEventData ",
+      "function OnPointerClick(eventData)",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果您希望接收 OnPointerClick 回调，则需要实现该接口。"
+  },
+  "LuaScript OnPointerDown": {
+    "prefix": "function OnPointerDown",
+    "scope": "lua",
+    "body": [
+      "---@param eventData UnityEngine.EventSystems.PointerEventData ",
+      "function OnPointerDown(eventData)",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果您希望接收 OnPointerDown 回调，则需要实现该接口。"
+  },
+  "LuaScript OnPointerEnter": {
+    "prefix": "function OnPointerEnter",
+    "scope": "lua",
+    "body": [
+      "---@param eventData UnityEngine.EventSystems.PointerEventData ",
+      "function OnPointerEnter(eventData)",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果您希望接收 OnPointerEnter 回调，则需要实现该接口。"
+  },
+  "LuaScript OnPointerExit": {
+    "prefix": "function OnPointerExit",
+    "scope": "lua",
+    "body": [
+      "---@param eventData UnityEngine.EventSystems.PointerEventData ",
+      "function OnPointerExit(eventData)",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果您希望接收 OnPointerExit 回调，则需要实现该接口。"
+  },
+  "LuaScript OnPointerUp": {
+    "prefix": "function OnPointerUp",
+    "scope": "lua",
+    "body": [
+      "---@param eventData UnityEngine.EventSystems.PointerEventData ",
+      "function OnPointerUp(eventData)",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果您希望接收 OnPointerUp 回调，则需要实现该接口。注意：为了接收 OnPointerUp 回调，您还必须实现 EventSystems.IPointerDownHandler 和 IPointerDownHandler 接口"
+  },
+  "LuaScript OnBeginDrag": {
+    "prefix": "function OnBeginDrag",
+    "scope": "lua",
+    "body": [
+      "---@param eventData UnityEngine.EventSystems.PointerEventData ",
+      "function OnBeginDrag(eventData)",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果您希望接收 OnBeginDrag 回调，则需要实现此接口。注意：除了 IBeginDragHandler 接口外，您还需要实现 IDragHandler 接口。"
+  },
+  "LuaScript OnCancel": {
+    "prefix": "function OnCancel",
+    "scope": "lua",
+    "body": [
+      "---@param eventData UnityEngine.EventSystems.BaseEventData ",
+      "function OnCancel(eventData)",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果您希望接收 OnCancel 回调，则需要实现该接口。"
+  },
+  "LuaScript OnDrag": {
+    "prefix": "function OnDrag",
+    "scope": "lua",
+    "body": [
+      "---@param eventData UnityEngine.EventSystems.PointerEventData ",
+      "function OnDrag(eventData)",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果您希望接收 OnDrag 回调，则需要实现该接口。"
+  },
+  "LuaScript OnUnityDrop": {
+    "prefix": "function OnUnityDrop",
+    "scope": "lua",
+    "body": [
+      "---@param eventData UnityEngine.EventSystems.PointerEventData ",
+      "function OnUnityDrop(eventData)",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果您希望接收 OnUnityDrop 回调，则需要实现该接口。"
+  },
+  "LuaScript OnEndDrag": {
+    "prefix": "function OnEndDrag",
+    "scope": "lua",
+    "body": [
+      "---@param eventData UnityEngine.EventSystems.PointerEventData ",
+      "function OnEndDrag(eventData)",
+      "\t$0",
+      "end"
+    ],
+    "description": "如果您希望接收 OnEndDrag 回调，则需要实现该接口。"
+  }
+}
