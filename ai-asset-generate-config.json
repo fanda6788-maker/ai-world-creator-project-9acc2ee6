@@ -3,6 +3,7 @@
   "workspaces": [
     {
       "activeMode": "agent",
+      "createdAt": 1795152288905,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -22,8 +23,8 @@
             "parameters": {
               "faceCount": 2000,
               "modelVendor": "douyin-3d",
-              "quality": "standard",
-              "styleId": 2
+              "styleId": 2,
+              "quality": "standard"
             },
             "prompt": "生成一群伦敦街头乞丐"
           },
@@ -41,8 +42,8 @@
             "parameters": {
               "faceCount": 2000,
               "modelVendor": "douyin-3d",
-              "quality": "standard",
-              "styleId": 2
+              "styleId": 2,
+              "quality": "standard"
             },
             "prompt": "盘坐在地上乞讨"
           },
@@ -992,6 +993,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795146468397,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -3312,6 +3314,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795146427220,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -8753,6 +8756,106 @@
           },
           "artifactId": "fog-alley-chop-house",
           "revisionId": "external:automation:d8426d8f-30a2-4d08-a066-7941430eb4fc:fa2aa0f47467948a95bf1d7280a7542d4740c58ae30c1057701fde0412bb0980:fa2aa0f47467948a95bf1d7280a7542d4740c58ae30c1057701fde0412bb0980"
+        },
+        {
+          "createdAtUtc": "2026-11-23T12:51:55.675Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "雾巷餐馆独立室内版",
+            "summary": "维多利亚雾巷中一间可推门进入的平民餐馆，含临街门面、完整室内、黑场过场与多人进出体验。",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/46a1042cecee4dd9801360a23eed6c9c.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/86g8f1z8svgwnmx4.wprefab",
+            "metadata": {
+              "capacity": 150907,
+              "faceCount": 28468,
+              "logicalCenter": [
+                0,
+                40.22499999497086,
+                -7.331249808321862
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": true,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "fog-alley-chop-house",
+          "revisionId": "external:automation:038170ee-9bb1-4392-8d5b-6ae402617805:3bd16d63ae42eaf469fc06c85ce1d157a0a79978391232695e4dfe40fb1e2596:3bd16d63ae42eaf469fc06c85ce1d157a0a79978391232695e4dfe40fb1e2596"
+        },
+        {
+          "createdAtUtc": "2026-11-23T13:04:04.941Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "雾巷餐馆明亮独立室内",
+            "summary": "维多利亚雾巷中一间可推门进入的平民餐馆，含临街门面、完整室内、黑场过场与多人进出体验。",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/fce8ddda969640a684e474f04dcc46dd.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/unraai7jstb3mrso.wprefab",
+            "metadata": {
+              "capacity": 150907,
+              "faceCount": 28468,
+              "logicalCenter": [
+                0,
+                40.22499999497086,
+                -7.331249808321862
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": true,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "fog-alley-chop-house",
+          "revisionId": "external:automation:1153f400-41e9-4ee9-bd5c-a25c2c7410fd:3554e719d27290420d7e590a4ebff36f2263b8c3c70ffd379aea5befbe203465:3554e719d27290420d7e590a4ebff36f2263b8c3c70ffd379aea5befbe203465"
+        },
+        {
+          "createdAtUtc": "2026-11-23T13:10:47.585Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "雾巷餐馆原版室内传送版",
+            "summary": "维多利亚雾巷中一间可推门进入的平民餐馆，含临街门面、完整室内、黑场过场与多人进出体验。",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/5db307aff4fd46d78eefb23e6029d649.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/qdfiom3owbfkijj3.wprefab",
+            "metadata": {
+              "capacity": 150907,
+              "faceCount": 28468,
+              "logicalCenter": [
+                0,
+                40.22499999497086,
+                -7.331249808321862
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": true,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "fog-alley-chop-house",
+          "revisionId": "external:automation:1b7e150f-e7ba-4b5c-b45b-c30e6e834074:ffdf5a7f53d438f9db43aaf2bcee9f44aef20df644957929ceeba53ed5b1614d:ffdf5a7f53d438f9db43aaf2bcee9f44aef20df644957929ceeba53ed5b1614d"
+        },
+        {
+          "createdAtUtc": "2026-11-23T13:20:09.939Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "雾巷餐馆仅外壳",
+            "summary": "维多利亚雾巷中一间可推门进入的平民餐馆，含临街门面、完整室内、黑场过场与多人进出体验。",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/96e19db52f4f485b858634c3e4286c91.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/sn1ax4hvrykktqp5.wprefab",
+            "metadata": {
+              "capacity": 30412,
+              "faceCount": 6664,
+              "logicalCenter": [
+                0,
+                0,
+                -6.802125461917388
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "fog-alley-chop-house",
+          "revisionId": "external:automation:df68d281-05ee-491e-97b3-fed96a54b959:f5efd73bb15097d492fd4a4d93731306d90d5ed12eb29fa6ba03afc7b90c3079:f5efd73bb15097d492fd4a4d93731306d90d5ed12eb29fa6ba03afc7b90c3079"
         }
       ],
       "routeMode": "best_effort",
@@ -8769,6 +8872,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795146275235,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -12994,6 +13098,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795144172016,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -18831,6 +18936,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795110310834,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -20483,6 +20589,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795109743523,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -23528,6 +23635,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795109724647,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -24182,6 +24290,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795109707357,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -27304,6 +27413,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795109352267,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -28548,6 +28658,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795109172950,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -30938,6 +31049,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795109021313,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -33111,6 +33223,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795108988518,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -34720,6 +34833,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795108969245,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -36619,6 +36733,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795107648945,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -38939,6 +39054,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795099995463,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -44149,6 +44265,1107 @@
           "artifactId": "victorian-streets",
           "revisionId": "turn_1795103129389_71ytkcfg__archive__archive-728d55cdfd1e0325f7acea94aab554fde086c20ef47b8bd2ad7c99670783b1fb",
           "sourceMessageId": "agent:turn_1795103129389_71ytkcfg:assistant"
+        },
+        {
+          "createdAtUtc": "2026-11-22T12:18:14.579Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "维多利亚街道设施更新",
+            "summary": "victorian-streets-renewal",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/82920c1283b541408a1ed2c10e052ad4.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/b4iaz3fyt8sjavoc.wprefab",
+            "metadata": {
+              "capacity": 75001,
+              "faceCount": 65451,
+              "logicalCenter": [
+                -0.3614592320556582,
+                0.3499999940395355,
+                -0.12379837036132812
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "victorian-streets-renewal",
+          "revisionId": "external:automation:a0e0e44f-73d9-471b-857d-455f6d7cc00b:e79df7e0777558364f4fb0c3064ec3a52fafd43504dbafdbf793cda401eb422d:e79df7e0777558364f4fb0c3064ec3a52fafd43504dbafdbf793cda401eb422d"
+        },
+        {
+          "createdAtUtc": "2026-11-22T12:35:11.825Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "维多利亚街道设施更新",
+            "summary": "victorian-streets-renewal",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/9056e90becb54583a41e942932c37ed5.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/y7ut9jbm7d9nz5k8.wprefab",
+            "metadata": {
+              "capacity": 75001,
+              "faceCount": 65451,
+              "logicalCenter": [
+                -0.3614592320556582,
+                0.3499999940395355,
+                -0.12379837036132812
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "victorian-streets-renewal",
+          "revisionId": "external:automation:bad8ad6e-61d5-4b5a-9b37-33c3f1f1a203:b3ed4e5f75434e3fce0f6fdd173be266ee11f010b472646b9058cba2666ce3c4:b3ed4e5f75434e3fce0f6fdd173be266ee11f010b472646b9058cba2666ce3c4"
+        },
+        {
+          "createdAtUtc": "2026-11-23T12:02:34.047Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "维多利亚街道更新_保留原灯",
+            "summary": "victorian-streets-renewal",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/575667ef4668405a8fee491546468825.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/6urno8th4s5o6e29.wprefab",
+            "metadata": {
+              "capacity": 46219,
+              "faceCount": 44869,
+              "logicalCenter": [
+                -0.3614592320556582,
+                0.3499999940395355,
+                -0.12379837036132812
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "victorian-streets-renewal",
+          "revisionId": "external:automation:5aaa5781-0697-439b-98fc-b16ab2ac8c30:6613e6ec047158e70ca054deaf9477b2d997a49421bc3e170fcc1c8d01c33e8c:6613e6ec047158e70ca054deaf9477b2d997a49421bc3e170fcc1c8d01c33e8c"
+        },
+        {
+          "createdAtUtc": "2026-11-23T12:23:24.237Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "餐馆外壳与剧院路面修复",
+            "summary": "local-shell-road-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/d22fa7c9e0b7470395efe25663779484.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/345vmekl05hel8xg.wprefab",
+            "metadata": {
+              "capacity": 7050,
+              "faceCount": 6560,
+              "logicalCenter": [
+                19.300003051757812,
+                -0.2700004577636719,
+                -19.340377807617188
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "local-shell-road-repair",
+          "revisionId": "external:automation:08585345-6559-41e5-8ad5-7844c1bb7c40:1f488e079dac84d160f4b2ff76a51b039959c8815ae149218be75d5f76fcd584:1f488e079dac84d160f4b2ff76a51b039959c8815ae149218be75d5f76fcd584"
+        },
+        {
+          "createdAtUtc": "2026-11-23T12:31:28.275Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "餐馆外壳与剧院路面修复",
+            "summary": "local-shell-road-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/f37de198ba044b26b9f49f0171ffbbe9.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/ytf5kn6s0gk72vdz.wprefab",
+            "metadata": {
+              "capacity": 7338,
+              "faceCount": 6848,
+              "logicalCenter": [
+                19.300003051757812,
+                -0.2700004577636719,
+                -19.340377807617188
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "local-shell-road-repair",
+          "revisionId": "external:automation:f50f2651-dd60-4215-838b-eb17811c8779:c3de36de6c917390a5f5a982156685bd6cf4afed3ddab94e1263032d238e348e:c3de36de6c917390a5f5a982156685bd6cf4afed3ddab94e1263032d238e348e"
+        },
+        {
+          "createdAtUtc": "2026-11-23T12:34:08.987Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "餐馆外壳与剧院路面修复",
+            "summary": "local-shell-road-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/5876462b1e9f48f7997b8802b7a512fb.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/m75saoj0fslp0jio.wprefab",
+            "metadata": {
+              "capacity": 7350,
+              "faceCount": 6860,
+              "logicalCenter": [
+                19.300003051757812,
+                -0.2700004577636719,
+                -19.480369567871094
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "local-shell-road-repair",
+          "revisionId": "external:automation:7a657963-eb78-4851-9bdc-d72bf63303e7:cf93632441fb64a4c734e8137e282fd381a6447475989d8eb37882846055836e:cf93632441fb64a4c734e8137e282fd381a6447475989d8eb37882846055836e"
+        },
+        {
+          "createdAtUtc": "2026-11-23T12:51:58.891Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "剧院平整路面",
+            "summary": "local-shell-road-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/b0b0dc74a412481d92333877e0413dc2.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/87y76x539p0fhqhr.wprefab",
+            "metadata": {
+              "capacity": 6982,
+              "faceCount": 6692,
+              "logicalCenter": [
+                19.300003051757812,
+                -0.2700004577636719,
+                -31.529998779296875
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "local-shell-road-repair",
+          "revisionId": "external:automation:33ddb15d-2657-4b8c-a229-01af8eb11435:88c1235c5fa76fe5b8197f4f930ad06ffd1ef0d9e812da26d6319af6f7aa37f0:88c1235c5fa76fe5b8197f4f930ad06ffd1ef0d9e812da26d6319af6f7aa37f0"
+        },
+        {
+          "createdAtUtc": "2026-11-23T13:22:02.564Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "统一规则街道路面",
+            "summary": "victorian-streets-renewal",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/1b2e4927e3d940159c26612478c25416.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/a673lduobog2825v.wprefab",
+            "metadata": {
+              "capacity": 46099,
+              "faceCount": 44869,
+              "logicalCenter": [
+                -0.3614592320556582,
+                0.3499999940395355,
+                -0.12379837036132812
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "victorian-streets-renewal",
+          "revisionId": "external:automation:0a2f59ec-5758-425c-9535-64e206294e69:05e257b753a444c4a8ac59359450a4a61845fa0ef36916491cfe80c07c5e554b:05e257b753a444c4a8ac59359450a4a61845fa0ef36916491cfe80c07c5e554b"
+        },
+        {
+          "createdAtUtc": "2026-11-23T13:22:04.707Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "剧院统一规则路面",
+            "summary": "local-shell-road-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/13aa1159c05d41de90032cd0f17e8651.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/ysa6oimuhmmi1vyg.wprefab",
+            "metadata": {
+              "capacity": 6922,
+              "faceCount": 6692,
+              "logicalCenter": [
+                19.300003051757812,
+                -0.2700004577636719,
+                -31.529998779296875
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "local-shell-road-repair",
+          "revisionId": "external:automation:ef664fc4-1095-4287-83aa-b3be0314c8a3:c512fb02ab61a300ea9183e7fdf30779ae1dc8335fcb86cdbb7c4ebd9b7dfb39:c512fb02ab61a300ea9183e7fdf30779ae1dc8335fcb86cdbb7c4ebd9b7dfb39"
+        },
+        {
+          "createdAtUtc": "2026-12-01T04:09:45.106Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "警署与报社闭合双门",
+            "summary": "sealed-public-doors",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/05e32f302e9648a890a0c38ac0b3f8c4.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/zasxfwdkscn0d60f.wprefab",
+            "metadata": {
+              "capacity": 4016,
+              "faceCount": 216,
+              "logicalCenter": [
+                -2.8799978494644165,
+                -0.7932097911834717,
+                52.924998780712485
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "sealed-public-doors",
+          "revisionId": "external:automation:875e1ab0-906f-49f3-aa22-7ec09ff06783:7403c0235308794fce99f9ff6be7f97d6f4c1b04f91d855c5bda6f8eeaeb1c1a:7403c0235308794fce99f9ff6be7f97d6f4c1b04f91d855c5bda6f8eeaeb1c1a"
+        },
+        {
+          "createdAtUtc": "2026-12-01T04:12:44.408Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "警署报社完整封闭大门",
+            "summary": "sealed-public-doors",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/73c48f49e4bb4061bdb0426fa1c347c6.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/8gvm3jb3xkqd88hv.wprefab",
+            "metadata": {
+              "capacity": 4228,
+              "faceCount": 228,
+              "logicalCenter": [
+                -2.8799978494644165,
+                -0.7932097911834717,
+                52.96499969623983
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "sealed-public-doors",
+          "revisionId": "external:automation:1e8940ba-700a-47ec-8549-b7ce37a55ffe:1f3d143ffd1b466a931331f44f5455e3cbe7793221972600189ef70dc0626103:1f3d143ffd1b466a931331f44f5455e3cbe7793221972600189ef70dc0626103"
+        },
+        {
+          "createdAtUtc": "2026-12-01T04:26:56.558Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "警署报社闭合门窗",
+            "summary": "sealed-public-doors",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/080a93278e4f4c78badeacd6d18858c2.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/8oqf3igdhhl0u9m9.wprefab",
+            "metadata": {
+              "capacity": 8052,
+              "faceCount": 3852,
+              "logicalCenter": [
+                -0.9712495803833008,
+                -0.7932097911834717,
+                68.50749969482422
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "sealed-public-doors",
+          "revisionId": "external:automation:643192fd-3d88-436e-9a84-0f0ce3676d52:7c84b46dd2237ec821c7cd0e805ae7bcfc1659b02a2d8de3122d4975280947a4:7c84b46dd2237ec821c7cd0e805ae7bcfc1659b02a2d8de3122d4975280947a4"
+        },
+        {
+          "createdAtUtc": "2026-12-01T04:30:27.567Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "警署报社闭合门窗",
+            "summary": "sealed-public-doors",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/0a85ae8598704c7a97b83b7539c41a84.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/p8kfnerquv3amjrx.wprefab",
+            "metadata": {
+              "capacity": 10664,
+              "faceCount": 6264,
+              "logicalCenter": [
+                -1.4612493515014648,
+                -0.7932097911834717,
+                68.50749969482422
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "sealed-public-doors",
+          "revisionId": "external:automation:e03431de-d674-4425-bfea-5e617e41b278:d9e2f836266c9bfcc9c777f25a40a2b94c81d86ce3c7231017082b6fa4d28e45:d9e2f836266c9bfcc9c777f25a40a2b94c81d86ce3c7231017082b6fa4d28e45"
+        },
+        {
+          "createdAtUtc": "2026-12-01T04:41:57.756Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "全图道路缺口补齐",
+            "summary": "road-gap-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/80184052c7e644d5b2b424134cbaa648.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/mmk3fsbrl6upw3b5.wprefab",
+            "metadata": {
+              "capacity": 2728,
+              "faceCount": 2528,
+              "logicalCenter": [
+                -3.0000038146972656,
+                -0.3310000002384186,
+                -5.677806854248047
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "road-gap-repair",
+          "revisionId": "external:automation:e872bf04-91bb-4afc-9975-8f3a468a55af:5152cfe16894b73aa97e0ec4437e01cfc6c6f881522e0e06739dc41342e4b3ac:5152cfe16894b73aa97e0ec4437e01cfc6c6f881522e0e06739dc41342e4b3ac"
+        },
+        {
+          "createdAtUtc": "2026-12-01T04:44:10.099Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "全图道路缺口补齐",
+            "summary": "road-gap-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/504d8fa9ea114d2eb0fffdbad156fe26.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/efyvgfe3to64v0jr.wprefab",
+            "metadata": {
+              "capacity": 3118,
+              "faceCount": 2918,
+              "logicalCenter": [
+                -3.0000038146972656,
+                -0.3310000002384186,
+                -5.726306915283203
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "road-gap-repair",
+          "revisionId": "external:automation:d0129e20-c363-4ecf-8ae7-976cbf803098:c04fb8527c9e41b634349c5e38e09408cea6e17321b8e1a8f0172b658844af4c:c04fb8527c9e41b634349c5e38e09408cea6e17321b8e1a8f0172b658844af4c"
+        },
+        {
+          "createdAtUtc": "2026-12-01T04:46:11.744Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "全图道路缺口补齐",
+            "summary": "road-gap-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/b1dd716efe9741a68664aebacab18afb.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/tw91a82jmiyfhfqz.wprefab",
+            "metadata": {
+              "capacity": 3118,
+              "faceCount": 2918,
+              "logicalCenter": [
+                -3.0000038146972656,
+                -0.3310000002384186,
+                -5.726306915283203
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "road-gap-repair",
+          "revisionId": "external:automation:dd3c6b3f-7489-41b0-98ed-b8f5f74b7522:d94847cd9956f62720f346d07a02eef361a75d4dbd22886cc04435d7713d16c9:d94847cd9956f62720f346d07a02eef361a75d4dbd22886cc04435d7713d16c9"
+        },
+        {
+          "createdAtUtc": "2026-12-01T04:50:32.151Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "全图连续整齐街面",
+            "summary": "road-gap-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/1d1f548f3e7442ebbbcc2e7ebb235f85.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/5ojp63vp45og7xwy.wprefab",
+            "metadata": {
+              "capacity": 464,
+              "faceCount": 264,
+              "logicalCenter": [
+                -0.5,
+                -0.3799999952316284,
+                0
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "road-gap-repair",
+          "revisionId": "external:automation:4ba41d48-2d19-4bf7-b1c2-94ab05022fbf:80474ded801e5b2cb68e5b7d7d43473b14a357deeefab7dc3eb3ed7090e1ac00:80474ded801e5b2cb68e5b7d7d43473b14a357deeefab7dc3eb3ed7090e1ac00"
+        },
+        {
+          "createdAtUtc": "2026-12-01T04:54:37.997Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "全图连续整齐街面",
+            "summary": "road-gap-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/92b2de498fde469a977a492201a17505.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/n467hlv4y6kkp9qr.wprefab",
+            "metadata": {
+              "capacity": 8297,
+              "faceCount": 8097,
+              "logicalCenter": [
+                -0.5,
+                -0.3799999952316284,
+                0
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "road-gap-repair",
+          "revisionId": "external:automation:af3481dd-f4e0-4463-8c8a-b637c593d9a6:f3b70a01497884d017a581bc008cc638f043060182709d1fb9fa670bbd5cb1fe:f3b70a01497884d017a581bc008cc638f043060182709d1fb9fa670bbd5cb1fe"
+        },
+        {
+          "createdAtUtc": "2026-12-01T04:57:39.972Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "全图连续整齐街面",
+            "summary": "road-gap-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/7e264ab6e3b94719b9dfb029551cf124.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/c9gadmk3w4n1srup.wprefab",
+            "metadata": {
+              "capacity": 9225,
+              "faceCount": 9025,
+              "logicalCenter": [
+                -0.5,
+                -0.3799999952316284,
+                0
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "road-gap-repair",
+          "revisionId": "external:automation:2cd84332-13b5-40b8-aa6d-237cfb371958:c15744cde90dd4f9dd6b1658f185d758dcdbef85698c536f75faa5afbb9e88bc:c15744cde90dd4f9dd6b1658f185d758dcdbef85698c536f75faa5afbb9e88bc"
+        },
+        {
+          "createdAtUtc": "2026-12-01T06:56:17.289Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸内部楼梯与房门修正",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/a2352440b5964963ac3d474774c97acc.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/avifql9u91k4lm8c.wprefab",
+            "metadata": {
+              "capacity": 41746,
+              "faceCount": 35244,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:cb254364-0350-40cc-8fad-cd53a76364fe:6f03d0d6169944466815623acc2a1d44a5c66873e69f3f8a84d4e1f90655fd2e:6f03d0d6169944466815623acc2a1d44a5c66873e69f3f8a84d4e1f90655fd2e"
+        },
+        {
+          "createdAtUtc": "2026-12-01T07:06:35.513Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸内部楼梯与房门修正",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/c8fb130e79014182bbe192baed952a3c.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/zi6xfto2uekmb7to.wprefab",
+            "metadata": {
+              "capacity": 32326,
+              "faceCount": 28300,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:af7c2381-0d1c-4e4b-ba5e-3112820734c9:efcb0511684054e9562e88ede638f8f515c6019ead9757c4cb062a77ecfbe3ac:efcb0511684054e9562e88ede638f8f515c6019ead9757c4cb062a77ecfbe3ac"
+        },
+        {
+          "createdAtUtc": "2026-12-05T09:33:53.936Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "岛岸石板补铺",
+            "summary": "shoreline-paving",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/bcfbcfb0d0a246d295b8667a39d4fde1.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/srk93srqbrmzc2vl.wprefab",
+            "metadata": {
+              "capacity": 829,
+              "faceCount": 629,
+              "logicalCenter": [
+                -1.5,
+                -0.5400000214576721,
+                -26
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "shoreline-paving",
+          "revisionId": "external:automation:6c9f60d9-eafc-481a-ac78-14270398ecc8:925f14a655cd026ef99b06b555fd4f72259098cd1fc0c5f74129df2ba0fd6940:925f14a655cd026ef99b06b555fd4f72259098cd1fc0c5f74129df2ba0fd6940"
+        },
+        {
+          "createdAtUtc": "2026-12-05T09:52:33.953Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "岛岸空地石板过渡",
+            "summary": "shoreline-grade",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/975fd7269f6747af887efef2e2ad457b.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/qovvxqw09i6e3vq5.wprefab",
+            "metadata": {
+              "capacity": 2047,
+              "faceCount": 1847,
+              "logicalCenter": [
+                1.5,
+                4.442500114440918,
+                -10
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "shoreline-grade",
+          "revisionId": "external:automation:cf0f68f4-3368-430a-a223-8299ba35c2f0:ded0b882fb2a98f33f1d71fdd1e093b60a1a703dbea16317a22d162595d6b68d:ded0b882fb2a98f33f1d71fdd1e093b60a1a703dbea16317a22d162595d6b68d"
+        },
+        {
+          "createdAtUtc": "2026-12-05T09:59:10.945Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "侦探事务所后厅挂板修正",
+            "summary": "agency-wall-fixture-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/878cf6de8558435299c18fd393392693.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/h2nvak7izg79xhcv.wprefab",
+            "metadata": {
+              "capacity": 17284,
+              "faceCount": 16564,
+              "logicalCenter": [
+                0.03534126281738281,
+                5.298190686175985e-8,
+                -6.555000007152557
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "agency-wall-fixture-repair",
+          "revisionId": "external:automation:5db08445-2004-46ce-aca8-dfc8402e2ba9:7e57c5240b485e4089ee2d6d9f0db0baed33de40033ac7a03b4177493395ce6d:7e57c5240b485e4089ee2d6d9f0db0baed33de40033ac7a03b4177493395ce6d"
+        },
+        {
+          "createdAtUtc": "2026-12-05T10:06:05.041Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "侦探事务所后厅挂板修正",
+            "summary": "agency-wall-fixture-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/f7f418c28c464bbca7058bca76689d22.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/618zyqxuhgn8om0i.wprefab",
+            "metadata": {
+              "capacity": 17284,
+              "faceCount": 16564,
+              "logicalCenter": [
+                0.03534126281738281,
+                5.298190686175985e-8,
+                -6.555000007152557
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "agency-wall-fixture-repair",
+          "revisionId": "external:automation:2c12a8ce-50ad-4e9f-833a-f10b306bc268:7c6ad7cc92362ad03fe4cdfe2bf0eff1a3d28447a7624f87868d351dfae09d47:7c6ad7cc92362ad03fe4cdfe2bf0eff1a3d28447a7624f87868d351dfae09d47"
+        },
+        {
+          "createdAtUtc": "2026-12-05T10:21:10.951Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "剧院座椅朝向修正",
+            "summary": "theatre-seating-fix",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/b5b5ed5d56624c7aa61d1bb1db88b094.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/ta6khroh1o6hlov6.wprefab",
+            "metadata": {
+              "capacity": 4760,
+              "faceCount": 3640,
+              "logicalCenter": [
+                0,
+                -0.8989999890327454,
+                7.84000039100647
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "theatre-seating-fix",
+          "revisionId": "external:automation:7966b97e-a2d3-4526-959c-7a0642c0c0af:21da5d6f1e8ec42a99e5748836bc4e680ad082d6a8ba44e6ba4676e36f6c7b02:21da5d6f1e8ec42a99e5748836bc4e680ad082d6a8ba44e6ba4676e36f6c7b02"
+        },
+        {
+          "createdAtUtc": "2026-12-05T10:21:45.202Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸内部楼梯与房门修正",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/11a0b2f7edb14f659c993ed23e32fd5b.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/6hs98kecsf28jbfj.wprefab",
+            "metadata": {
+              "capacity": 32326,
+              "faceCount": 28300,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:8e9f0592-d231-4f79-ba76-ac1883db623d:3abe1afad07ae3f755c5b481121e3a62f3a5a0e1690e72d6edba098c56cd055d:3abe1afad07ae3f755c5b481121e3a62f3a5a0e1690e72d6edba098c56cd055d"
+        },
+        {
+          "createdAtUtc": "2026-12-06T03:40:49.678Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "全图连通街面",
+            "summary": "road-unified-links",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/634f6fe033a24a9c83b62a3e198202d2.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/27gwhsdvt0dil6cz.wprefab",
+            "metadata": {
+              "capacity": 15625,
+              "faceCount": 15425,
+              "logicalCenter": [
+                1.5,
+                9.541391372680664,
+                -10
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "road-unified-links",
+          "revisionId": "external:automation:4c5a757a-d19d-4fbe-9b59-8f1ad5fa2b4d:09163fddf64c737b48f11bfde120510861e599de59001f0e33224e432481e26c:09163fddf64c737b48f11bfde120510861e599de59001f0e33224e432481e26c"
+        },
+        {
+          "createdAtUtc": "2026-12-06T04:04:13.072Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "全图连通街面",
+            "summary": "road-unified-links",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/1524699cf03d4d2e9dead5ca8a763c77.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/bjb942beg64f213k.wprefab",
+            "metadata": {
+              "capacity": 15625,
+              "faceCount": 15425,
+              "logicalCenter": [
+                1.5,
+                9.541391372680664,
+                -10
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "road-unified-links",
+          "revisionId": "external:automation:50003709-b150-43e4-bd0a-a49d55119aa3:b1cf9a2ef0b3e3e27cd828de840b67ef19b88751d0f99e8c00f3ab0ecf472bc7:b1cf9a2ef0b3e3e27cd828de840b67ef19b88751d0f99e8c00f3ab0ecf472bc7"
+        },
+        {
+          "createdAtUtc": "2026-12-06T04:24:56.892Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸内部楼梯与房门修正",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/f21dcd9d996f44698008f04b8e8021ef.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/utvw1kp0ewtiozqd.wprefab",
+            "metadata": {
+              "capacity": 32338,
+              "faceCount": 28312,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:0d3b9be2-c416-42ba-a2f6-b4a30d7cb2bb:1b718f7639b542df7f96341e5b661f8a4f50c2eecc564a686f48b01f4600bb77:1b718f7639b542df7f96341e5b661f8a4f50c2eecc564a686f48b01f4600bb77"
+        },
+        {
+          "createdAtUtc": "2026-12-06T04:25:53.391Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "事务所后厅桌面物件修正",
+            "summary": "agency-desk-fit",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/db9c0513d04e4d6ba8dd2d37d7962c36.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/23y6auchwnkb2awt.wprefab",
+            "metadata": {
+              "capacity": 11992,
+              "faceCount": 11192,
+              "logicalCenter": [
+                -0.035340612602269506,
+                3.5762786065873797e-9,
+                6.889000201696428
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "agency-desk-fit",
+          "revisionId": "external:automation:c4cb55f7-8b0a-45c3-91d6-638a2c33020b:99137312f14b6386dce61b4f290c3cdf0936eda01acc38d356032f6b66383108:99137312f14b6386dce61b4f290c3cdf0936eda01acc38d356032f6b66383108"
+        },
+        {
+          "createdAtUtc": "2026-12-06T04:29:18.185Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸内部楼梯与房门修正",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/fe7cfa7924ef4d37988ff9787afb8fb6.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/p13wfjnlwtvsyps9.wprefab",
+            "metadata": {
+              "capacity": 32302,
+              "faceCount": 28300,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:3a0bd8b5-6fe6-4ca5-a10f-01c657ecc1c1:bc584c4545ebdbbf7db5afc2e8a012c44f1f9513e8732b12d4842edd534448ac:bc584c4545ebdbbf7db5afc2e8a012c44f1f9513e8732b12d4842edd534448ac"
+        },
+        {
+          "createdAtUtc": "2026-12-06T04:36:29.747Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸内部楼梯与房门修正",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/4d7a279474154d95a7a1d2e81939b582.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/tw7aw2h26mnf7v7s.wprefab",
+            "metadata": {
+              "capacity": 32302,
+              "faceCount": 28300,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:d3fdbeef-aeff-4b91-96c9-e836553f8f41:e86c99c0d3343c4ab029b89398f5b4ead9b6734847adb3903da7899fc53b7653:e86c99c0d3343c4ab029b89398f5b4ead9b6734847adb3903da7899fc53b7653"
+        },
+        {
+          "createdAtUtc": "2026-12-08T02:39:58.348Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "事务所楼梯与返场推理修正",
+            "summary": "agency-route-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/33345d13d22c446c8c7dcb222676bec2.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/u793r84almr2v6oh.wprefab",
+            "metadata": {
+              "capacity": 3152,
+              "faceCount": 92,
+              "logicalCenter": [
+                3.050000031087407,
+                0,
+                10.376750323921442
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "agency-route-repair",
+          "revisionId": "external:automation:ba52aa4f-cb98-4fee-9f9a-606fa6e32c51:e4e4c735c3ec5300678bcd9ff2462f6b26834d07cb17f1eb56ea550f20646ae1:e4e4c735c3ec5300678bcd9ff2462f6b26834d07cb17f1eb56ea550f20646ae1"
+        },
+        {
+          "createdAtUtc": "2026-12-08T02:44:30.899Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸室内修正",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/2c8920cb42204747b66ed3da8256e62b.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/7ra4ejn5k7tgwxss.wprefab",
+            "metadata": {
+              "capacity": 30772,
+              "faceCount": 28300,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:dca2496d-cc37-4fbf-944e-7a1cd5b7a74b:298df6e11e31a5b81ea65dbf282e43d5f69017b6b7953d0e2da01405f338d37d:298df6e11e31a5b81ea65dbf282e43d5f69017b6b7953d0e2da01405f338d37d"
+        },
+        {
+          "createdAtUtc": "2026-12-08T04:53:10.456Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸实体楼梯与常开房门",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/be518a51e2a7438eae9cc848ac7e725e.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/ntl6se1dpfpr51hl.wprefab",
+            "metadata": {
+              "capacity": 30268,
+              "faceCount": 28300,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:fd8d304e-bf4d-40ca-a23b-3b99524ab70c:28d5a259aca05beb9f4e23d6c91ffe33294f705c9674836a95d8281af4467ead:28d5a259aca05beb9f4e23d6c91ffe33294f705c9674836a95d8281af4467ead"
+        },
+        {
+          "createdAtUtc": "2026-12-08T05:06:30.113Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "事务所实体楼梯与推理提示",
+            "summary": "office-physical-stairs",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/815a639e400c40efb23e9fd3b0225f0c.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/0pl8k8d8vm4qtarv.wprefab",
+            "metadata": {
+              "capacity": 47550,
+              "faceCount": 45260,
+              "logicalCenter": [
+                -0.06799953669577663,
+                0.09415365010499954,
+                6.545364804562026
+              ],
+              "rigged": false
+            },
+            "hasRuntimeScript": true,
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "office-physical-stairs",
+          "revisionId": "external:automation:6cce1885-9b98-4bc7-9560-454db86ae0a0:81ad20fae336c7697165576b0758f33845ec5570c600f80ef9ef3aac1c8257f7:81ad20fae336c7697165576b0758f33845ec5570c600f80ef9ef3aac1c8257f7"
+        },
+        {
+          "createdAtUtc": "2026-12-08T10:04:19.963Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸实体楼梯与常开房门",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/9ad3e4b73dfb4d8bb84bcc2187a41389.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/xhd2k9q3j35yr3kk.wprefab",
+            "metadata": {
+              "capacity": 30220,
+              "faceCount": 28252,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:a5146612-73d5-4bb7-97c5-0813b91c6815:e40160395c239666c1649806e5f868ee0aed40fb6a22666323cd6e3ec2a406f5:e40160395c239666c1649806e5f868ee0aed40fb6a22666323cd6e3ec2a406f5"
+        },
+        {
+          "createdAtUtc": "2026-12-08T10:58:23.450Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸实体楼梯与常开房门",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/2de3fc8195cb4737bc7d47fba112acdb.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/71t38fxsziiur0od.wprefab",
+            "metadata": {
+              "capacity": 29140,
+              "faceCount": 27172,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:29855166-0555-44f9-b630-6a88853e7933:57cc16d40ee160ffbcc67ea7e4717a9cfe380378e943d3513f490de05ba0b766:57cc16d40ee160ffbcc67ea7e4717a9cfe380378e943d3513f490de05ba0b766"
+        },
+        {
+          "createdAtUtc": "2026-12-08T11:13:23.959Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "事务所原深木装修补足",
+            "summary": "office-overhead-rail-fix",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/9548e46a986b444c88f31cd63bb7cbe5.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/dp2kupvkmhh7jbyy.wprefab",
+            "metadata": {
+              "capacity": 15332,
+              "faceCount": 15132,
+              "logicalCenter": [
+                -0.08500003814697266,
+                0.0036781926173716784,
+                6.927499771118164
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "office-overhead-rail-fix",
+          "revisionId": "external:automation:edaf315d-9380-4767-8c1c-9bcd455b7e68:53464f4e37988b322e86fe53dacf81938c9d57cf9f1c8e82590ef0a2f21f7be0:53464f4e37988b322e86fe53dacf81938c9d57cf9f1c8e82590ef0a2f21f7be0"
+        },
+        {
+          "createdAtUtc": "2026-12-08T11:41:36.866Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸实体楼梯与常开房门",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/e69ab45bb8b04bfcaafefb9086ffbc8d.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/35v449dsmwsytnwb.wprefab",
+            "metadata": {
+              "capacity": 29944,
+              "faceCount": 27976,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:c42015fa-2c43-4c8a-bb5a-d930a00dda8f:cee389e4450441854285518d6bffdc68d6269a5e8692d6e0f15d4c84569425d9:cee389e4450441854285518d6bffdc68d6269a5e8692d6e0f15d4c84569425d9"
+        },
+        {
+          "createdAtUtc": "2026-12-08T12:10:42.007Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸实体楼梯与常开房门",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/a3b89526eb324cb9967525e3fb497a5b.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/kl27cjbgcena23kj.wprefab",
+            "metadata": {
+              "capacity": 29896,
+              "faceCount": 27928,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:1abb14df-f1fe-4c5e-ad05-550c6995f35e:1755c5c26a0102a31b655db7ccea46eb60f4d54e73961f0f741511c4bfe2ac05:1755c5c26a0102a31b655db7ccea46eb60f4d54e73961f0f741511c4bfe2ac05"
+        },
+        {
+          "createdAtUtc": "2026-12-08T13:21:22.554Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "事务所原深木装修",
+            "summary": "office-floating-posts-fix",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/ef11ba307bcb47a98b464226672826e0.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/gvsoy558bckzkalk.wprefab",
+            "metadata": {
+              "capacity": 17144,
+              "faceCount": 16944,
+              "logicalCenter": [
+                0,
+                2.98023217215615e-10,
+                6.545364856719971
+              ],
+              "rigged": false
+            },
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "office-floating-posts-fix",
+          "revisionId": "external:automation:4efbc00d-0cd2-46cb-a178-5098c98c5f1f:35d52f5b0bff0e68c70e816f7c14510ddc345e52ee62182c1ab1113aaa4e0b79:35d52f5b0bff0e68c70e816f7c14510ddc345e52ee62182c1ab1113aaa4e0b79"
+        },
+        {
+          "createdAtUtc": "2026-12-08T14:40:05.710Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸实体楼梯与常开房门",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/fd2cb44f5e584c34bae048ec48414b38.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/yznpwztvbnyfafmv.wprefab",
+            "metadata": {
+              "capacity": 33969,
+              "faceCount": 28036,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "assetContentType": "single_topology",
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:f0bc8358-148b-4cda-8e22-d2eacb2598dd:1ad74a794c1107335d70bf4a2210cdb1bbdcd36a24d882d5e0a8934100e32336:1ad74a794c1107335d70bf4a2210cdb1bbdcd36a24d882d5e0a8934100e32336"
+        },
+        {
+          "createdAtUtc": "2026-12-08T15:13:03.339Z",
+          "type": "wprefab",
+          "artifact": {
+            "displayName": "宅邸实体楼梯与常开房门",
+            "summary": "earnshaw-circulation-repair",
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/3a33de5d04f4488680b2b1af2d1657a0.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/pdng33fw2t7b44ae.wprefab",
+            "metadata": {
+              "capacity": 33969,
+              "faceCount": 28036,
+              "logicalCenter": [
+                0,
+                0.20000000298023224,
+                7.489999771118164
+              ],
+              "rigged": false
+            },
+            "assetContentType": "single_topology",
+            "hasAudio": false,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "earnshaw-circulation-repair",
+          "revisionId": "external:automation:f7b33c20-5e03-4908-9856-7a73e8e38cac:a9f643bcd41a80b77b3f8fbdabdd34bb899e97964117b32f3dce8a96484ced11:a9f643bcd41a80b77b3f8fbdabdd34bb899e97964117b32f3dce8a96484ced11"
         }
       ],
       "routeMode": "best_effort",
@@ -44165,6 +45382,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795018372533,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -45793,6 +47011,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1795003607672,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -55671,6 +56890,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794995640505,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -58503,17 +59723,13 @@
           "revisionId": "external:automation:55863ad1-3704-408e-a229-2e8f03c506b2:1868b705df74f8364befdc0099c6a05b7bf5e1f07a0fe3bc526a8c4305cc6fb0:1868b705df74f8364befdc0099c6a05b7bf5e1f07a0fe3bc526a8c4305cc6fb0"
         },
         {
-          "type": "wprefab",
-          "artifactId": "detective-agency-prologue-overlay",
-          "revisionId": "external:automation:a584b2b7-b685-426a-ba8f-7ceab2bac390:bb5b3fbd55af5216171100072705205b2a6446483e00685a92962cd0b4c40549:bb5b3fbd55af5216171100072705205b2a6446483e00685a92962cd0b4c40549",
           "createdAtUtc": "2026-11-21T11:50:00.072Z",
+          "type": "wprefab",
           "artifact": {
-            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/kv9o2c3ajwoio7ec.wprefab",
             "displayName": "侦探事务所勒索信交互修复",
             "summary": "维多利亚伦敦侦探事务所的建筑外壳与三层室内空间，通过门口与门厅的锚点互相传送。",
-            "hasRuntimeScript": true,
-            "hasAudio": true,
-            "hasExpandableAssets": true,
+            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/3abda3e74a284e828f747562964bdc28.png",
+            "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/kv9o2c3ajwoio7ec.wprefab",
             "metadata": {
               "capacity": 22031,
               "faceCount": 3640,
@@ -58524,8 +59740,12 @@
               ],
               "rigged": false
             },
-            "thumbnailUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/3abda3e74a284e828f747562964bdc28.png"
-          }
+            "hasRuntimeScript": true,
+            "hasAudio": true,
+            "hasExpandableAssets": true
+          },
+          "artifactId": "detective-agency-prologue-overlay",
+          "revisionId": "external:automation:a584b2b7-b685-426a-ba8f-7ceab2bac390:bb5b3fbd55af5216171100072705205b2a6446483e00685a92962cd0b4c40549:bb5b3fbd55af5216171100072705205b2a6446483e00685a92962cd0b4c40549"
         }
       ],
       "routeMode": "best_effort",
@@ -58542,6 +59762,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794931337740,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -58620,6 +59841,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794737879444,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -62570,6 +63792,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794737611219,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -65045,6 +66268,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794718780732,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -68335,6 +69559,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794718669628,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -71604,6 +72829,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794718147379,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -73899,6 +75125,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794718040907,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -80629,6 +81856,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794717967915,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -84718,6 +85946,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794717781658,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -92161,6 +93390,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794717627793,
       "customTitle": "维多利亚时代伦敦警察局，三层红砖市政建筑，深灰屋顶、石质窗框、中央拱门与徽章位置，独立完整建筑，正面入口清晰，无地面无人物，可进入交互",
       "directModelPreferences": {
         "faceCount": 2000,
@@ -96274,6 +97504,7 @@
     },
     {
       "activeMode": "agent",
+      "createdAt": 1794715605641,
       "directModelPreferences": {
         "faceCount": 2000,
         "modelVendor": "douyin-3d",
@@ -99930,7 +101161,7 @@
     }
   ],
   "draftConfig": {
-    "activeMode": "direct-model",
+    "activeMode": "agent",
     "directModelPreferences": {
       "faceCount": 2000,
       "modelVendor": "douyin-3d",

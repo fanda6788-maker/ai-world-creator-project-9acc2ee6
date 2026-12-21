@@ -383,12 +383,6 @@ function Update()
       reasoningShown = true
       reasoningStep = 1
       showReasoning()
-    elseif state.reasoningReady and not state.reasoningComplete and not panelOpen and not reasoningNoticeShown then
-      reasoningNoticeShown = true
-      showEvidence("map", 6, false, true, true)
-      if titleText then titleText.text = "推理时刻已就绪" end
-      if explainText then explainText.text = "六件证物已经集齐。\n\n返回侦探事务所，整理证物并完成四组推论。\n\n谁写了信？有没有绑匪？为什么离开？藏在哪里？" end
-      setButtonText(closeButton, "收起手册，返回事务所")
     end
     if state.reasoningReady and reasoningStep == 0 and panelOpen and statusText then
       statusText.color = CS.UnityEngine.Color(1, 0.75, 0.25, 0.55 + 0.45 * math.abs(math.sin(CS.UnityEngine.Time.unscaledTime * 3)))

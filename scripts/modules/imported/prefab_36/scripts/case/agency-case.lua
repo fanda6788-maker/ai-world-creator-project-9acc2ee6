@@ -115,7 +115,7 @@ local PROLOGUE_ITEMS = {
   } },
   { speaker = "案件手册", lines = {
     "新案件：《雾灯下的赎金信》",
-    "当前目标：查看事务所一层入口正前方圆桌上的勒索信。",
+    "当前目标：前往侦探事务所一楼中间桌子附近，靠近勒索信后点击“查看”。",
   } },
 }
 
@@ -194,13 +194,26 @@ function GetObjectiveText()
     return "六件证物已集齐：返回侦探事务所，开启推理时刻"
   end
   if caseState.act == "prologue" then
-    return "查看事务所桌上的勒索信"
+    return "前往侦探事务所一楼中间桌子附近，靠近勒索信后点击查看"
   end
   if caseState.act == "agency_letter" then
-    return "查看事务所一层入口圆桌上的勒索信"
+    return "前往侦探事务所一楼中间桌子附近，靠近勒索信后点击查看"
   end
   if caseState.act == "mansion_search" then
-    return "前往恩肖船长宅邸搜索证据"
+    local locations = {
+      {"tin","一楼厨房：靠近饼干罐，点击查看"},
+      {"letter","一楼书房：查看写字台文件架上的校方来信"},
+      {"notebook","沿楼梯到二楼卧室：查看书桌上的练习册"},
+      {"footprint","二楼卧室窗边：查看窗台上的小鞋印"},
+      {"diary","二楼卧室书桌：查看梅的日记"},
+      {"map","二楼卧室绘本旁：查看蜡笔画地图"},
+    }
+    for _, item in ipairs(locations) do
+      if not (caseState.evidence or {})[item[1]] then
+        return "恩肖宅邸搜证（" .. tostring(caseState.clue_count or 0) .. "/6）\n建议调查：" .. item[2] .. "\n靠近证物后点击查看；可自由选择搜证顺序。"
+      end
+    end
+    return "证物已集齐，返回侦探事务所一楼中间桌子附近，开启推理时刻"
   end
   if caseState.act == "boathouse_search" then
     return "前往泰晤士河边的废弃船屋"
@@ -213,21 +226,9 @@ function IsSequenceRunning()
 end
 
 function Update()
+  caseState.objective = GetObjectiveText()
   if caseState.reasoningReady and not caseState.reasoningComplete then
-    local actor = DouyinActorService.GetLocalActor()
-    if actor ~= nil and reasoningAnchor ~= nil then
-      local position = actor.position
-      local anchor = reasoningAnchor.position
-      local dx, dz = position.x - anchor.x, position.z - anchor.z
-      if dx * dx + dz * dz <= 100 and math.abs(position.y - anchor.y) <= 3 then
-        if isDialogueOpen() then
-          local ui = resolveDialogueUi()
-          if ui ~= nil then ui.CloseDialogue() end
-        end
-        sequence = nil
-        caseState.act = "reasoning"
-      end
-    end
+    -- 推理由事务所入口实际完成传送时开启，靠近建筑或桌子均不触发。
     return
   end
   if sequence == nil then

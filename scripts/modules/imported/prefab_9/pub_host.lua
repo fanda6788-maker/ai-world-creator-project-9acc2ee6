@@ -145,6 +145,15 @@ function RequestDrink(actor)
     return drinks
 end
 
+-- 平台确认放下后，取消尚未完成的递杯补偿，避免酒杯再次被挂回手中。
+function ReleaseGlass(actor)
+    if pendingActor == actor then
+        pendingActor = nil
+        pendingGlass = nil
+        pendingTimer = 0
+    end
+end
+
 -- 打开牌桌小游戏界面。
 function OpenCardGame()
     local ui = getUi()

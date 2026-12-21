@@ -12,3 +12,5 @@ ai-sessions/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+.awc-agent/conversations/

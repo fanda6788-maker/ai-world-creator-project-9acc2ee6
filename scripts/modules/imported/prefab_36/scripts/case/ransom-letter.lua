@@ -47,8 +47,24 @@ local function refreshButtonText()
   end
 end
 
+local function isNearLetter(currentActor)
+  if currentActor == nil or not currentActor.isLocal then
+    return false
+  end
+  if letterAnchor == nil then
+    letterAnchor = self.transform:Find("维多利亚式勒索信") or self.transform
+  end
+  local actorPosition = currentActor.position
+  local letterPosition = letterAnchor.position
+  local dx = actorPosition.x - letterPosition.x
+  local dz = actorPosition.z - letterPosition.z
+  local heightOffset = actorPosition.y - letterPosition.y
+  -- 信件在一楼桌面。保留同层靠近的范围，排除上方楼层。
+  return dx * dx + dz * dz <= 6.25 and heightOffset >= -1.8 and heightOffset <= 1.0
+end
+
 function OnActorTriggerEnter(actor)
-  if actor == nil or not actor.isLocal then
+  if not isNearLetter(actor) then
     return
   end
   localActor = actor
@@ -69,7 +85,7 @@ function OnActorTriggerExit(actor)
 end
 
 function OnFocus(handType)
-  if localActor == nil or interactorButton ~= nil then
+  if interactorButton ~= nil or not isNearLetter(localActor) then
     return
   end
   interactorButton = self:AddInteractorButton()
@@ -81,7 +97,7 @@ function OnLostFocus(handType)
 end
 
 function OnInteractorButtonClick(index)
-  if index ~= 1 or localActor == nil then
+  if index ~= 1 or not isNearLetter(localActor) then
     return
   end
   if host == nil or type(host.NotifyLetterInspect) ~= "function" then
@@ -101,22 +117,12 @@ function Update()
   local now = CS.UnityEngine.Time.unscaledTime
   if now < nextCheck then return end
   nextCheck = now + 0.15
-  if letterAnchor == nil then
-    letterAnchor = self.transform:Find("维多利亚式勒索信") or self.transform
-  end
   local player = CS.DouyinPlayerService.GetLocalPlayer()
-  if player == nil then return end
-  local actor = player:GetActor()
-  if actor == nil then return end
-  local position = actor.position
-  local target = letterAnchor.position
-  local dx = position.x - target.x
-  local dz = position.z - target.z
-  local near = dx * dx + dz * dz <= 6.25 and math.abs(position.y - target.y) <= 2.5
-  if near then
+  local actor = player and player:GetActor()
+  if isNearLetter(actor) then
     OnActorTriggerEnter(actor)
   elseif localActor ~= nil then
-    OnActorTriggerExit(actor)
+    OnActorTriggerExit(localActor)
   end
 end
 

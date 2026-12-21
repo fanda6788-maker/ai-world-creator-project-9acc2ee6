@@ -1,3 +1,4 @@
+---@id 7a90653a-9d4d-4ed4-927a-43acb9e0eed7
 -- 案件进度由本地玩家的交互修改，场景节点流式加载时仍可共享。
 local Case = { required = 4, total = 6, count = 0 }
 local collected = {}

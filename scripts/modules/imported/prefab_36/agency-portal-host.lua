@@ -188,6 +188,13 @@ local function performTeleport()
   lockedActor:Teleport(
     CS.UnityEngine.Vector3(pos.x, pos.y, pos.z),
     CS.UnityEngine.Quaternion(rot.x, rot.y, rot.z, rot.w))
+  local caseProgress = rawget(_G, "AwcCase")
+  if pendingDirection == "enter" and type(caseProgress) == "table"
+      and (caseProgress.clue_count or 0) >= 6 and caseProgress.reasoningReady
+      and not caseProgress.reasoningComplete then
+    caseProgress.act = "reasoning"
+    caseProgress.objective = "推理时刻：逐项分析六件证物"
+  end
   return true
 end
 

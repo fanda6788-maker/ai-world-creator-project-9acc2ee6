@@ -74,7 +74,8 @@ local function refreshButtonText()
   local label = interactorButton:GetComponentInChildren(
     typeof(CS.UnityEngine.UI.Text), true)
   if label ~= nil then
-    label.text = "查看证物"
+    local names = {notebook="练习册",footprint="窗台脚印",diary="梅的日记",map="蜡笔画地图",tin="饼干罐",letter="校方来信"}
+    label.text = "查看：" .. (names[EvidenceKey] or "证物")
   end
 end
 

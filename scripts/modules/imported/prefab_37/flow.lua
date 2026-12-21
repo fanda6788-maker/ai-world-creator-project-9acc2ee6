@@ -396,12 +396,14 @@ end
 
 -- 触发区脚本调用：本地玩家进入吊床范围
 function BeginReveal()
+  if state ~= "idle" then return false end
   local caseState = rawget(_G, "AwcCase")
   if type(caseState) ~= "table" or caseState.reasoningComplete ~= true then
     callUi("SetObjective", "先集齐宅邸六件证物，并返回事务所完成推理")
     return false
   end
   beginSequence()
+  return true
 end
 
 -- 界面调用：推进一条对白

@@ -36,6 +36,20 @@ end
 local localActorId = nil
 local interactorButton = nil
 
+function Start()
+  -- 外观门扇使用进入传送交互，其碰撞不得堵住玩家靠近入口的路线。
+  if Mode ~= "enter" or runtimeScope == nil then return end
+  local door = runtimeScope:GetGameObjectByPath("EarnshawExterior/BuildingShell/EntranceDoorAssembly/DoorLeafPivot")
+  if door == nil and self.transform.parent ~= nil and self.transform.parent.parent ~= nil then
+    local node = self.transform.parent.parent:Find("EarnshawExterior/BuildingShell/EntranceDoorAssembly/DoorLeafPivot")
+    if node ~= nil then door = node.gameObject end
+  end
+  if door ~= nil then
+    local colliders = door:GetComponentsInChildren(typeof(CS.UnityEngine.Collider), true)
+    for i = 0, colliders.Length - 1 do colliders[i].enabled = false end
+  end
+end
+
 local function refreshButtonText()
   if interactorButton == nil then
     return

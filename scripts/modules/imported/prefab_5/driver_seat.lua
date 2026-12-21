@@ -38,6 +38,15 @@ local standAnchor = nil
 local interactionButton = nil
 local localActorId = nil
 local hasPassenger = false
+local mustLeaveBeforeBoarding = false
+
+local function isNearVehicle(actor)
+  if actor == nil then return false end
+  local position = actor.position
+  local target = self.transform.position
+  local dx, dz = position.x - target.x, position.z - target.z
+  return dx * dx + dz * dz <= 10.24 and math.abs(position.y - target.y) <= 3
+end
 
 -- 在座 Actor -> 座位锚点；远端 Avatar 也走同一套对齐表现。
 local seatedActors = {}
@@ -187,10 +196,16 @@ function OnActorTriggerExit(actor)
   if not hasPassenger then
     self:DisableInteraction()
     localActorId = nil
+    removeInteractionButton()
   end
 end
 
 function OnFocus(handType)
+  local actor = DouyinActorService.GetLocalActor()
+  if not hasPassenger and (mustLeaveBeforeBoarding or not isNearVehicle(actor)) then
+    removeInteractionButton()
+    return
+  end
   ensureInteractionButton()
 end
 
@@ -210,6 +225,10 @@ function OnInteractorButtonClick(index)
   if hasPassenger then
     actor:StandUp(self.gameObject)
   else
+    if mustLeaveBeforeBoarding or not isNearVehicle(actor) then
+      removeInteractionButton()
+      return
+    end
     if actor:IsFlying() then return end
     if resolveSeatTrans() == nil then return end
     actor:SitDown(self.gameObject)
@@ -233,6 +252,7 @@ function OnSeatEntered(actor, handType)
 
   if actor.isLocal then
     hasPassenger = true
+    localActorId = actor.actorID
     -- 先交接驾驶状态，避免按钮或相机调用出错时马车一直停在锁定状态。
     setVehicleDriver(true, actor)
     self:EnableInteraction()
@@ -252,9 +272,36 @@ function OnSeatExited(actor)
     hasPassenger = false
     -- 先收回驾驶状态，保证离座后马车立即停止响应摇杆。
     setVehicleDriver(false, nil)
-    setButtonText("上车")
+    mustLeaveBeforeBoarding = true
+    localActorId = nil
+    removeInteractionButton()
+    self:DisableInteraction()
     restoreDefaultCameraView()
   end
+end
+
+function Update()
+  if hasPassenger then return end
+  local actor = DouyinActorService.GetLocalActor()
+  if not isNearVehicle(actor) then
+    mustLeaveBeforeBoarding = false
+    localActorId = nil
+    removeInteractionButton()
+    self:DisableInteraction()
+    return
+  end
+  if mustLeaveBeforeBoarding then
+    removeInteractionButton()
+    return
+  end
+  localActorId = actor.actorID
+  self:EnableInteraction()
+  ensureInteractionButton()
+end
+
+function OnDisable()
+  removeInteractionButton()
+  localActorId = nil
 end
 
 -- 坐姿动画会持续改变 Hips 相对根节点的位置，必须在动画更新后重对齐。

@@ -1920,7 +1920,7 @@
             "remoteUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAApiKUjxhFNgwpT5IM8HgSc7QHxift0g_zCwOueDbPT2eI6tZEqk9j7Hj786BnbFF8/a8f84d4726244eebafa522563affb4f9.jpeg"
           },
           "turnId": "turn_1795102174717_br4qbhli",
-          "updatedAt": 1795102421981,
+          "updatedAt": 1796139712361,
           "mapSize": 64,
           "terrainDescription": "这片区域为四面被海洋环绕的海岛，整体面积大半是外缘环绕的草原与岩石地形组合的滨海岸带，环岛边缘为裸露岩石的缓岩岸，内侧衔接草被覆盖的平缓草原，地势从岸线向岛中部微缓抬升。岛心区域由纵横连通的道路网络分割出二十余块形状规整的铺装硬质场地，道路以中心环岛为枢纽向东西南北四个方向延伸，路网整体呈正交网格布局，所有铺装场地通过道路互联互通，区域内地势整体平缓无明显高差起伏，各场地间以道路自然衔接，铺装区域外围与周边草原平缓过渡。",
           "terrainTypes": [
@@ -1949,12 +1949,13 @@
               "description": "道路（公路，交通线路，铺装/土路）",
               "color": "#725729"
             }
-          ]
+          ],
+          "graphId": "d7e0ba1a-d188-48e1-9c15-d077a492306e"
         }
       },
       "asyncAsset3dTasks": [],
       "createdAt": 1795102181410,
-      "updatedAt": 1795103019443,
+      "updatedAt": 1796139712361,
       "workspaceId": "workspace_opoo2f2g",
       "opencodeSessionId": "ses_e0b9274b8ffek5B7PI92XeVCA4",
       "annotationSubmissions": {}
